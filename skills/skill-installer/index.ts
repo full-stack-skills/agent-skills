@@ -79,7 +79,7 @@ async function getMarketplaceSkills(): Promise<Skill[]> {
       for (const plugin of marketplace.plugins) {
         if (plugin.skills) {
           for (const skillPath of plugin.skills) {
-            // skillPath is like "./skills/vue2"
+            // skillPath is like "./skills/vue-2"
             // Resolve absolute path relative to project root (parent of .claude-plugin)
             const projectRoot = path.resolve(path.dirname(MARKETPLACE_PATH), "..");
             const absoluteSkillPath = path.resolve(projectRoot, skillPath);
@@ -170,7 +170,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
           properties: {
             skill_path: {
               type: "string",
-              description: "The path of the skill to install (e.g., './skills/vue2')",
+              description: "The path of the skill to install (e.g., './skills/vue-2')",
             },
           },
           required: ["skill_path"],

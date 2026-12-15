@@ -93,6 +93,12 @@ docs/_build
 **/.env.local
 **/.env.*.local
 *.json
+!/skills/agent-browser-trace/package.json
+!/skills/agent-plugins/examples/extension-plugin/org.example.editor/settings.json
+!/skills/agent-plugins/examples/extension-plugin/plugin.json
+!/skills/agent-plugins/examples/minimal-plugin/plugin.json
+!/skills/agent-plugins/examples/remote-mcp-plugin/mcp.json
+!/skills/agent-plugins/examples/remote-mcp-plugin/plugin.json
 !cloud-agents-server/agents/maternal-recovery.json
 assets/personal-asset-index.json
 
@@ -126,6 +132,7 @@ Servers
 .claude
 .claude/
 AGENTS.md
+!/AGENTS.md
 CLAUDE.md
 .agentscope/
 .mimocode/

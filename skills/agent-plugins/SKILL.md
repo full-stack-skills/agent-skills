@@ -1,12 +1,12 @@
 ---
-name: agent-plugins-skill
+name: agent-plugins
 description: 基于 Agent Plugins 1.0.0 规范设计、创建、迁移或审查可移植智能体插件（plugin.json、Agent Skills、mcp.json、客户端扩展）；实现插件加载器或做兼容性评测时也使用。
 license: Apache-2.0
 ---
 
 # Agent Plugins 插件开发
 
-本技能以 [Agent Plugins 1.0.0 正式规范](https://agent-plugins.org/specification)为事实源，帮助智能体产出可移植插件，或实现符合规范的客户端。下列参考资料是中文释义和原创示例；出现分歧时，以正式规范正文为准，再参考[官方 JSON Schemas](https://agent-plugins.org/schemas)。不要把本技能的版本 `agent-plugins-skill`、插件自身 `version` 与 Agent Plugins 规范版本混为一谈。
+本技能以 [Agent Plugins 1.0.0 正式规范](https://agent-plugins.org/specification)为事实源，帮助智能体产出可移植插件，或实现符合规范的客户端。下列参考资料是中文释义和原创示例；出现分歧时，以正式规范正文为准，再参考[官方 JSON Schemas](https://agent-plugins.org/schemas)。不要把本技能的版本 `agent-plugins`、插件自身 `version` 与 Agent Plugins 规范版本混为一谈。
 
 ## 何时使用
 

@@ -24,7 +24,7 @@ skill-installer(action="search_skills", query="vue")
 
 ### Install a skill
 ```
-skill-installer(action="install_skill", skill_path="./skills/vue3")
+skill-installer(action="install_skill", skill_path="./skills/vue-3")
 ```
 
 ## Tools

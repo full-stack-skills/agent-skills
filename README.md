@@ -29,12 +29,12 @@ npx skills add full-stack-skills/agent-skills
 | Skill | Description |
 |-------|-------------|
 | `agent-browser` | Browser automation CLI for AI agents. Install, commands, selectors, sessions, CDP/streaming. |
-| `agent-plugins-skill` | Build, migrate, review, and implement Agent Plugins 1.0.0 packages and clients, with manifest, Skills, MCP, extension, and conformance guidance. |
+| `agent-plugins` | Build, migrate, review, and implement Agent Plugins 1.0.0 packages and clients, with manifest, Skills, MCP, extension, and conformance guidance. |
 | `autoresearch` | Bounded autonomous iteration against verifiable goals, with debugging, fixing, security, and regression subflows. |
-| `browser-trace` | Sidecar capture of browser CDP events, screenshots, and DOM snapshots for debugging and auditing automation. |
+| `agent-browser-trace` | Sidecar capture of browser CDP events, screenshots, and DOM snapshots for debugging and auditing automation. |
 | `caveman` | Compresses responses while preserving technical substance, with adjustable brevity levels. |
-| `code-generator` | Code generation guidance — template-based generation, scaffolding, and automated code creation. |
-| `codebase-design` | Design or improve codebases using deep modules, clean seams, and testable interfaces. |
+| `agent-code-generator` | Code generation guidance — template-based generation, scaffolding, and automated code creation. |
+| `agent-codebase-design` | Design or improve codebases using deep modules, clean seams, and testable interfaces. |
 | `codegraph` | Semantic code intelligence for AI coding agents based on tree-sitter knowledge graph. Query code structure, symbol dependencies, call chains, and change impact. 20+ languages, 100% local. |
 | `mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers. Python FastMCP / TypeScript SDK. |
 | `skill-awesome` | The canonical knowledge base for designing Agent Skills. Contains distilled Agent Skills specifications. |
